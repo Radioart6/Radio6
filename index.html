@@ -9,14 +9,18 @@
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://radioart6.github.io/Radio6/">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="icon" type="image/png" href="logo.png">
+    
+    <!-- Mise à jour du Favicon (icône de l'onglet) -->
+    <link rel="icon" type="image/jpeg" href="LogoÉmission.jpg">
+    
     <title>Radio 6 - La Radio d'Art 6</title>
     
-    <!-- Paramètre anti-cache CSS -->
-    <link rel="stylesheet" href="style.css?v=1.6">
+    <!-- Paramètre anti-cache CSS mis à jour (v=1.7) -->
+    <link rel="stylesheet" href="style.css?v=1.7">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     
     <style>
+        /* (Tes styles personnalisés dans index.html restent inchangés) */
         .updates-container {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
@@ -151,7 +155,6 @@
             transform: translateY(-2px);
         }
 
-        /* --- NOUVEAU DESIGN AMÉLIORÉ DE LA BANNIÈRE ÉMISSION & COMPTE À REBOURS --- */
         .banner-event-octobre {
             background: linear-gradient(135deg, rgba(30, 58, 138, 0.85) 0%, rgba(15, 23, 42, 0.95) 100%);
             border: 2px solid rgba(59, 130, 246, 0.6);
@@ -209,7 +212,6 @@
             gap: 8px;
         }
         
-        /* Style du Compte à rebours */
         .event-countdown-box {
             background: rgba(15, 23, 42, 0.6);
             border: 1px solid rgba(59, 130, 246, 0.3);
@@ -268,11 +270,12 @@
 </head>
 <body>
 
-    <!-- Ecran d'accueil / Splash -->
+    <!-- Ecran d'accueil / Splash (Logo Noël mis à jour ici) -->
     <div id="splash-screen" class="splash-container">
         <div class="splash-content">
             <div class="logo-wrapper">
-                <img src="logo.png" alt="Logo Radio 6" class="splash-logo">
+                <!-- Nouveau logo de Noël -->
+                <img src="LogoÉmission.jpg" alt="Logo Radio 6 Noël" class="splash-logo">
             </div>
             <h1>RADIO 6</h1>
             <p class="splash-subtitle">La Radio d'Art 6 • Lycée Arcisse de Caumont</p>
@@ -284,7 +287,8 @@
     <div id="main-content" class="hidden">
         <header>
             <div class="logo-area">
-                <img src="logo.png" alt="Radio 6" class="header-logo">
+                <!-- Nouveau logo dans l'en-tête -->
+                <img src="LogoÉmission.jpg" alt="Radio 6 Noël" class="header-logo">
                 <div>
                     <strong class="site-title">RADIO 6</strong><br>
                     <small class="site-subtitle">Lycée Arcisse de Caumont</small>
@@ -315,6 +319,8 @@
             </nav>
         </header>
 
+        <!-- ... Le reste du code (formulaire login, admin, player, grilles, modals, scripts) reste exactement le même ... -->
+
         <!-- Fenêtre de connexion Admin -->
         <div id="login-modal" class="modal hidden">
             <div class="modal-content">
@@ -344,8 +350,6 @@
                 </div>
                 <a href="rejoindre.html" class="btn-join-banner">S'inscrire à Radio 6 ➔</a>
             </section>
-
-        
 
             <!-- Panneau Admin -->
             <section id="admin-panel" class="admin-card hidden">
