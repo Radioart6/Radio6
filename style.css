@@ -259,6 +259,8 @@ body.font-large { font-size: 1.15rem; }
     100% { opacity: 1; }
 }
 
+/* ... Reste de ton fichier style.css ... */
+
 /* ==========================================================================
    3. ÉCRAN D'ACCUEIL / START (SPLASH SCREEN DE NOËL)
    ========================================================================== */
@@ -297,6 +299,7 @@ body.season-mode .splash-container::after {
     height: 160px;
     margin: 0 auto 2rem auto;
     border-radius: 24px;
+    /* Changement de l'arrière-plan du wrapper pour correspondre au mode Noël */
     background-color: rgba(255, 255, 255, 0.04);
     padding: 10px;
     box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5), 0 0 30px rgba(220, 38, 38, 0.2);
