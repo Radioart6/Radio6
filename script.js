@@ -316,8 +316,8 @@ document.addEventListener('DOMContentLoaded', () => {
             if (headerLogo) headerLogo.src = 'logo.png';
         } else {
             document.body.classList.add('season-mode'); // Fait référence au mode Noël
-            if (splashLogo) splashLogo.src = 'logo.png';
-            if (headerLogo) headerLogo.src = 'logo.png';
+            if (splashLogo) splashLogo.src = 'LogoÉmission.jpg';
+            if (headerLogo) headerLogo.src = 'LogoÉmission.jpg';
         }
 
         applySeasonEffects();
