@@ -259,7 +259,7 @@ document.addEventListener('DOMContentLoaded', () => {
         return dict[lang] || dict['fr'] || {};
     }
 
-    // --- EFFETS ET ANIMATIONS DU MODE SAISON (AMÉLIORÉ) ---
+    // --- EFFETS ET ANIMATIONS DU MODE NOËL ---
     function applySeasonEffects() {
         let container = document.getElementById('season-effects');
         
@@ -275,18 +275,8 @@ document.addEventListener('DOMContentLoaded', () => {
         }
         container.innerHTML = '';
 
-        const month = new Date().getMonth();
-        let particles = ['🍂', '🍁'];
-
-        if (month >= 8 && month <= 10) {
-            particles = ['🍂', '🍁', '🌰'];
-        } else if (month === 11 || month <= 1) {
-            particles = ['❄️', '❅', '❆'];
-        } else if (month >= 2 && month <= 4) {
-            particles = ['🌸', '💮'];
-        } else {
-            particles = ['✨', '🫧'];
-        }
+        // Flocons de neige et icônes de Noël
+        const particles = ['❄️', '❅', '❆', '✨', '🎁'];
 
         for (let i = 0; i < 30; i++) {
             const p = document.createElement('span');
@@ -325,9 +315,9 @@ document.addEventListener('DOMContentLoaded', () => {
             if (splashLogo) splashLogo.src = 'logo.png';
             if (headerLogo) headerLogo.src = 'logo.png';
         } else {
-            document.body.classList.add('season-mode');
-            if (splashLogo) splashLogo.src = 'LogoArt6automne.png';
-            if (headerLogo) headerLogo.src = 'LogoArt6automne.png';
+            document.body.classList.add('season-mode'); // Fait référence au mode Noël
+            if (splashLogo) splashLogo.src = 'logo.png';
+            if (headerLogo) headerLogo.src = 'logo.png';
         }
 
         applySeasonEffects();
@@ -504,7 +494,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 settingsLabels[2].innerHTML = `<i class="fa-solid fa-font"></i> ${t.settingsFont || "Taille de la police :"}`;
             }
             if (selectTheme && selectTheme.options.length >= 3) {
-                selectTheme.options[0].text = t.settingsMediaSsn || "Mode Saison";
+                selectTheme.options[0].text = "Mode Noël";
                 selectTheme.options[1].text = t.settingsMediaDft || "Mode Sombre";
                 selectTheme.options[2].text = t.settingsMediaEar || "Mode clair";
             }
