@@ -1,22 +1,24 @@
 {
-  "name": "Radio 6",
+  "name": "Radio 6 Noël",
   "short_name": "Radio 6",
-  "description": "Espace de rediffusion et podcasts de Radio 6",
+  "description": "Espace de rediffusion et podcasts de Radio 6 - Édition Spéciale Noël",
   "start_url": "./index.html",
   "display": "standalone",
-  "background_color": "#180d0a",
-  "theme_color": "#ea580c",
+  "background_color": "#132e20",
+  "theme_color": "#dc2626",
   "gcm_sender_id": "103953800507",
   "icons": [
     {
       "src": "LogoÉmission.jpg",
       "sizes": "192x192",
-      "type": "image/png"
+      "type": "image/jpeg",
+      "purpose": "any maskable"
     },
     {
       "src": "LogoÉmission.jpg",
       "sizes": "512x512",
-      "type": "image/png"
+      "type": "image/jpeg",
+      "purpose": "any maskable"
     }
   ]
 }
