@@ -1,10 +1,11 @@
-const CACHE_NAME = 'radio6-v1.9';
+// Incrémentation de la version pour forcer la mise à jour du cache (v=1.10)
+const CACHE_NAME = 'radio6-v1.10';
 const ASSETS = [
   './',
   './index.html',
   './style.css',
   './script.js',
-  './LogoÉmission.jpg'
+  './LogoÉmission.jpg' // Le logo Noël est ajouté ici pour être mis en cache
 ];
 
 // Installation et mise en cache immédiate
