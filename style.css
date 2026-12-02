@@ -3,7 +3,7 @@
    ========================================================================== */
 
 /* --- MODE NOËL (PAR DÉFAUT) --- */
-:root, body.christmas-mode {
+:root, body.season-mode {
     --bg-color: #0d1b12;
     --card-bg: #132e20;
     --primary: #dc2626;
@@ -14,7 +14,7 @@
 }
 
 /* --- ANIMATION & EFFETS MODE NOËL --- */
-body.christmas-mode {
+body.season-mode {
     background: linear-gradient(-45deg, #0d1b12, #1b3b2b, #1e3a1e, #0a140e);
     background-size: 400% 400%;
     animation: christmasBgAnimation 16s ease infinite;
@@ -26,23 +26,23 @@ body.christmas-mode {
     100% { background-position: 0% 50%; }
 }
 
-body.christmas-mode .admin-card,
-body.christmas-mode .player-card,
-body.christmas-mode .folder-box,
-body.christmas-mode .banner-recrutement,
-body.christmas-mode .banner-event-octobre {
+body.season-mode .admin-card,
+body.season-mode .player-card,
+body.season-mode .folder-box,
+body.season-mode .banner-recrutement,
+body.season-mode .banner-event-octobre {
     border: 1px solid rgba(220, 38, 38, 0.35) !important;
     box-shadow: 0 10px 30px rgba(220, 38, 38, 0.15);
 }
 
 /* EN-TÊTE & PIED DE PAGE DE NOËL */
-body.christmas-mode header {
+body.season-mode header {
     border-bottom: 1px solid rgba(220, 38, 38, 0.35) !important;
     box-shadow: 0 4px 20px rgba(220, 38, 38, 0.2);
     background: linear-gradient(180deg, rgba(19, 46, 32, 0.98) 0%, rgba(13, 27, 18, 0.95) 100%);
 }
 
-body.christmas-mode .site-title::after {
+body.season-mode .site-title::after {
     content: " 🎄";
     font-size: 0.9rem;
     display: inline-block;
@@ -54,33 +54,33 @@ body.christmas-mode .site-title::after {
     100% { transform: rotate(10deg); }
 }
 
-body.christmas-mode footer {
+body.season-mode footer {
     border-top: 1px solid rgba(220, 38, 38, 0.25);
     background: rgba(13, 27, 18, 0.95);
     box-shadow: 0 -5px 20px rgba(0, 0, 0, 0.3);
 }
 
 /* BANDEAU DE DIRECT & COMPTE À REBOURS NOËL */
-body.christmas-mode .live-banner:not(.is-live) {
+body.season-mode .live-banner:not(.is-live) {
     border: 1px solid rgba(220, 38, 38, 0.4) !important;
     background: linear-gradient(135deg, rgba(19, 46, 32, 0.85) 0%, rgba(35, 74, 52, 0.65) 100%);
     box-shadow: 0 4px 18px rgba(220, 38, 38, 0.25);
 }
 
 /* LECTEUR AUDIO & BARRE DE PROGRESSION NOËL */
-body.christmas-mode .custom-player-bar {
+body.season-mode .custom-player-bar {
     border: 1px solid rgba(220, 38, 38, 0.4) !important;
     box-shadow: 0 0 20px rgba(220, 38, 38, 0.18);
     background: rgba(13, 27, 18, 0.9);
 }
 
-body.christmas-mode .progress-bar-fill {
+body.season-mode .progress-bar-fill {
     background: linear-gradient(90deg, #dc2626 0%, #f59e0b 100%);
     box-shadow: 0 0 10px rgba(245, 158, 11, 0.7);
     position: relative;
 }
 
-body.christmas-mode .progress-bar-fill::after {
+body.season-mode .progress-bar-fill::after {
     content: "🎁";
     position: absolute;
     right: -8px;
@@ -90,13 +90,13 @@ body.christmas-mode .progress-bar-fill::after {
 }
 
 /* DOSSIERS ET CARTES DE PODCASTS NOËL */
-body.christmas-mode .folder-box {
+body.season-mode .folder-box {
     position: relative;
     overflow: hidden;
     transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
-body.christmas-mode .folder-box::before {
+body.season-mode .folder-box::before {
     content: "⭐";
     position: absolute;
     right: 15px;
@@ -107,42 +107,42 @@ body.christmas-mode .folder-box::before {
     transition: transform 0.4s ease, opacity 0.4s ease;
 }
 
-body.christmas-mode .folder-box:hover::before {
+body.season-mode .folder-box:hover::before {
     transform: scale(1.25) rotate(15deg);
     opacity: 0.25;
 }
 
-body.christmas-mode .podcast-card {
+body.season-mode .podcast-card {
     border: 1px solid rgba(220, 38, 38, 0.22) !important;
     background: rgba(19, 46, 32, 0.55);
     transition: all 0.25s ease;
 }
 
-body.christmas-mode .podcast-card:hover {
+body.season-mode .podcast-card:hover {
     border-color: #dc2626 !important;
     box-shadow: 0 6px 20px rgba(220, 38, 38, 0.25);
     background: rgba(35, 74, 52, 0.7);
 }
 
 /* BOUTONS ET MODALES NOËL */
-body.christmas-mode .btn-play {
+body.season-mode .btn-play {
     background: linear-gradient(135deg, rgba(220, 38, 38, 0.25) 0%, rgba(245, 158, 11, 0.35) 100%);
     border: 1px solid rgba(220, 38, 38, 0.45);
     color: #fef2f2;
 }
 
-body.christmas-mode .btn-play:hover {
+body.season-mode .btn-play:hover {
     background: linear-gradient(135deg, #dc2626 0%, #b91c1c 100%);
     box-shadow: 0 0 14px rgba(220, 38, 38, 0.55);
     color: #ffffff;
 }
 
-body.christmas-mode .modal-content {
+body.season-mode .modal-content {
     border: 1px solid rgba(220, 38, 38, 0.45) !important;
     box-shadow: 0 20px 50px rgba(0, 0, 0, 0.75), 0 0 30px rgba(220, 38, 38, 0.25);
 }
 
-body.christmas-mode .param-box-update {
+body.season-mode .param-box-update {
     border-left-color: var(--accent);
     background-color: rgba(19, 46, 32, 0.6);
 }
@@ -276,7 +276,7 @@ body.font-large { font-size: 1.15rem; }
     transition: opacity 0.6s cubic-bezier(0.4, 0, 0.2, 1), transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
-body.christmas-mode .splash-container::after {
+body.season-mode .splash-container::after {
     content: "🎄 ❄️ 🎁";
     position: absolute;
     bottom: 20px;
