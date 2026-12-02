@@ -2,86 +2,86 @@
    1. VARIABLES DE COULEURS ET THÈMES
    ========================================================================== */
 
-/* --- MODE SAISON : AUTOMNE (PAR DÉFAUT) --- */
-:root, body.season-mode {
-    --bg-color: #180d0a;
-    --card-bg: #281711;
-    --primary: #ea580c;
+/* --- MODE NOËL (PAR DÉFAUT) --- */
+:root, body.christmas-mode {
+    --bg-color: #0d1b12;
+    --card-bg: #132e20;
+    --primary: #dc2626;
     --accent: #f59e0b;
-    --text: #ffedd5;
-    --text-muted: #a8a29e;
+    --text: #fef2f2;
+    --text-muted: #a7f3d0;
     --danger: #ef4444;
 }
 
-/* --- ANIMATION & NÉON MODE SAISON --- */
-body.season-mode {
-    background: linear-gradient(-45deg, #180d0a, #2a1208, #3b160b, #150906);
+/* --- ANIMATION & EFFETS MODE NOËL --- */
+body.christmas-mode {
+    background: linear-gradient(-45deg, #0d1b12, #1b3b2b, #1e3a1e, #0a140e);
     background-size: 400% 400%;
-    animation: seasonBgAnimation 16s ease infinite;
+    animation: christmasBgAnimation 16s ease infinite;
 }
 
-@keyframes seasonBgAnimation {
+@keyframes christmasBgAnimation {
     0% { background-position: 0% 50%; }
     50% { background-position: 100% 50%; }
     100% { background-position: 0% 50%; }
 }
 
-body.season-mode .admin-card,
-body.season-mode .player-card,
-body.season-mode .folder-box,
-body.season-mode .banner-recrutement,
-body.season-mode .banner-event-octobre {
-    border: 1px solid rgba(245, 158, 11, 0.35) !important;
-    box-shadow: 0 10px 30px rgba(245, 158, 11, 0.12);
+body.christmas-mode .admin-card,
+body.christmas-mode .player-card,
+body.christmas-mode .folder-box,
+body.christmas-mode .banner-recrutement,
+body.christmas-mode .banner-event-octobre {
+    border: 1px solid rgba(220, 38, 38, 0.35) !important;
+    box-shadow: 0 10px 30px rgba(220, 38, 38, 0.15);
 }
 
-/* EN-TÊTE & PIED DE PAGE SAISONNIERS */
-body.season-mode header {
-    border-bottom: 1px solid rgba(245, 158, 11, 0.35) !important;
-    box-shadow: 0 4px 20px rgba(234, 88, 12, 0.2);
-    background: linear-gradient(180deg, rgba(40, 23, 17, 0.98) 0%, rgba(24, 13, 10, 0.95) 100%);
+/* EN-TÊTE & PIED DE PAGE DE NOËL */
+body.christmas-mode header {
+    border-bottom: 1px solid rgba(220, 38, 38, 0.35) !important;
+    box-shadow: 0 4px 20px rgba(220, 38, 38, 0.2);
+    background: linear-gradient(180deg, rgba(19, 46, 32, 0.98) 0%, rgba(13, 27, 18, 0.95) 100%);
 }
 
-body.season-mode .site-title::after {
-    content: " 🍂";
+body.christmas-mode .site-title::after {
+    content: " 🎄";
     font-size: 0.9rem;
     display: inline-block;
-    animation: seasonLeafSway 3s ease-in-out infinite alternate;
+    animation: christmasSway 3s ease-in-out infinite alternate;
 }
 
-@keyframes seasonLeafSway {
-    0% { transform: rotate(-12deg); }
-    100% { transform: rotate(18deg); }
+@keyframes christmasSway {
+    0% { transform: rotate(-10deg); }
+    100% { transform: rotate(10deg); }
 }
 
-body.season-mode footer {
-    border-top: 1px solid rgba(245, 158, 11, 0.25);
-    background: rgba(24, 13, 10, 0.95);
+body.christmas-mode footer {
+    border-top: 1px solid rgba(220, 38, 38, 0.25);
+    background: rgba(13, 27, 18, 0.95);
     box-shadow: 0 -5px 20px rgba(0, 0, 0, 0.3);
 }
 
-/* BANDEAU DE DIRECT & COMPTE À REBOURS SAISON */
-body.season-mode .live-banner:not(.is-live) {
-    border: 1px solid rgba(245, 158, 11, 0.4) !important;
-    background: linear-gradient(135deg, rgba(40, 23, 17, 0.85) 0%, rgba(59, 22, 11, 0.65) 100%);
-    box-shadow: 0 4px 18px rgba(234, 88, 12, 0.25);
+/* BANDEAU DE DIRECT & COMPTE À REBOURS NOËL */
+body.christmas-mode .live-banner:not(.is-live) {
+    border: 1px solid rgba(220, 38, 38, 0.4) !important;
+    background: linear-gradient(135deg, rgba(19, 46, 32, 0.85) 0%, rgba(35, 74, 52, 0.65) 100%);
+    box-shadow: 0 4px 18px rgba(220, 38, 38, 0.25);
 }
 
-/* LECTEUR AUDIO & BARRE DE PROGRESSION SAISON */
-body.season-mode .custom-player-bar {
-    border: 1px solid rgba(245, 158, 11, 0.4) !important;
-    box-shadow: 0 0 20px rgba(245, 158, 11, 0.18);
-    background: rgba(24, 13, 10, 0.9);
+/* LECTEUR AUDIO & BARRE DE PROGRESSION NOËL */
+body.christmas-mode .custom-player-bar {
+    border: 1px solid rgba(220, 38, 38, 0.4) !important;
+    box-shadow: 0 0 20px rgba(220, 38, 38, 0.18);
+    background: rgba(13, 27, 18, 0.9);
 }
 
-body.season-mode .progress-bar-fill {
-    background: linear-gradient(90deg, #ea580c 0%, #f59e0b 100%);
+body.christmas-mode .progress-bar-fill {
+    background: linear-gradient(90deg, #dc2626 0%, #f59e0b 100%);
     box-shadow: 0 0 10px rgba(245, 158, 11, 0.7);
     position: relative;
 }
 
-body.season-mode .progress-bar-fill::after {
-    content: "🍁";
+body.christmas-mode .progress-bar-fill::after {
+    content: "🎁";
     position: absolute;
     right: -8px;
     top: -9px;
@@ -89,15 +89,15 @@ body.season-mode .progress-bar-fill::after {
     filter: drop-shadow(0 0 4px rgba(245, 158, 11, 0.8));
 }
 
-/* DOSSIERS ET CARTES DE PODCASTS SAISON */
-body.season-mode .folder-box {
+/* DOSSIERS ET CARTES DE PODCASTS NOËL */
+body.christmas-mode .folder-box {
     position: relative;
     overflow: hidden;
     transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
-body.season-mode .folder-box::before {
-    content: "🍂";
+body.christmas-mode .folder-box::before {
+    content: "⭐";
     position: absolute;
     right: 15px;
     bottom: -8px;
@@ -107,47 +107,47 @@ body.season-mode .folder-box::before {
     transition: transform 0.4s ease, opacity 0.4s ease;
 }
 
-body.season-mode .folder-box:hover::before {
+body.christmas-mode .folder-box:hover::before {
     transform: scale(1.25) rotate(15deg);
-    opacity: 0.22;
+    opacity: 0.25;
 }
 
-body.season-mode .podcast-card {
-    border: 1px solid rgba(245, 158, 11, 0.22) !important;
-    background: rgba(40, 23, 17, 0.55);
+body.christmas-mode .podcast-card {
+    border: 1px solid rgba(220, 38, 38, 0.22) !important;
+    background: rgba(19, 46, 32, 0.55);
     transition: all 0.25s ease;
 }
 
-body.season-mode .podcast-card:hover {
-    border-color: #f59e0b !important;
-    box-shadow: 0 6px 20px rgba(245, 158, 11, 0.25);
-    background: rgba(59, 22, 11, 0.7);
+body.christmas-mode .podcast-card:hover {
+    border-color: #dc2626 !important;
+    box-shadow: 0 6px 20px rgba(220, 38, 38, 0.25);
+    background: rgba(35, 74, 52, 0.7);
 }
 
-/* BOUTONS ET MODALES SAISON */
-body.season-mode .btn-play {
-    background: linear-gradient(135deg, rgba(234, 88, 12, 0.25) 0%, rgba(245, 158, 11, 0.35) 100%);
-    border: 1px solid rgba(245, 158, 11, 0.45);
-    color: #ffedd5;
+/* BOUTONS ET MODALES NOËL */
+body.christmas-mode .btn-play {
+    background: linear-gradient(135deg, rgba(220, 38, 38, 0.25) 0%, rgba(245, 158, 11, 0.35) 100%);
+    border: 1px solid rgba(220, 38, 38, 0.45);
+    color: #fef2f2;
 }
 
-body.season-mode .btn-play:hover {
-    background: linear-gradient(135deg, #ea580c 0%, #b45309 100%);
-    box-shadow: 0 0 14px rgba(234, 88, 12, 0.55);
+body.christmas-mode .btn-play:hover {
+    background: linear-gradient(135deg, #dc2626 0%, #b91c1c 100%);
+    box-shadow: 0 0 14px rgba(220, 38, 38, 0.55);
     color: #ffffff;
 }
 
-body.season-mode .modal-content {
-    border: 1px solid rgba(245, 158, 11, 0.45) !important;
-    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.75), 0 0 30px rgba(245, 158, 11, 0.25);
+body.christmas-mode .modal-content {
+    border: 1px solid rgba(220, 38, 38, 0.45) !important;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.75), 0 0 30px rgba(220, 38, 38, 0.25);
 }
 
-body.season-mode .param-box-update {
+body.christmas-mode .param-box-update {
     border-left-color: var(--accent);
-    background-color: rgba(40, 23, 17, 0.6);
+    background-color: rgba(19, 46, 32, 0.6);
 }
 
-/* PARTICULES DE SAISON */
+/* PARTICULES DE NEIGE / NOËL */
 #season-effects {
     position: fixed;
     top: 0;
@@ -164,7 +164,7 @@ body.season-mode .param-box-update {
     top: -40px;
     user-select: none;
     animation: particleFall linear infinite;
-    filter: drop-shadow(0 0 5px rgba(255, 255, 255, 0.3));
+    filter: drop-shadow(0 0 5px rgba(255, 255, 255, 0.4));
 }
 
 @keyframes particleFall {
@@ -174,7 +174,7 @@ body.season-mode .param-box-update {
     }
     100% {
         transform: translateY(105vh) rotate(360deg);
-        opacity: 0.1;
+        opacity: 0.2;
     }
 }
 
@@ -260,7 +260,7 @@ body.font-large { font-size: 1.15rem; }
 }
 
 /* ==========================================================================
-   3. ÉCRAN D'ACCUEIL / START (SPLASH SCREEN SAISONNIER)
+   3. ÉCRAN D'ACCUEIL / START (SPLASH SCREEN DE NOËL)
    ========================================================================== */
 .splash-container {
     position: fixed;
@@ -276,8 +276,8 @@ body.font-large { font-size: 1.15rem; }
     transition: opacity 0.6s cubic-bezier(0.4, 0, 0.2, 1), transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
-body.season-mode .splash-container::after {
-    content: "🍂 🍁 🍂";
+body.christmas-mode .splash-container::after {
+    content: "🎄 ❄️ 🎁";
     position: absolute;
     bottom: 20px;
     font-size: 1.8rem;
@@ -299,8 +299,8 @@ body.season-mode .splash-container::after {
     border-radius: 24px;
     background-color: rgba(255, 255, 255, 0.04);
     padding: 10px;
-    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5), 0 0 30px rgba(234, 88, 12, 0.2);
-    border: 1px solid rgba(245, 158, 11, 0.2);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5), 0 0 30px rgba(220, 38, 38, 0.2);
+    border: 1px solid rgba(220, 38, 38, 0.2);
     display: flex;
     align-items: center;
     justify-content: center;
@@ -329,7 +329,7 @@ body.season-mode .splash-container::after {
 }
 
 .btn-splash {
-    background: linear-gradient(135deg, var(--primary) 0%, #b45309 100%);
+    background: linear-gradient(135deg, var(--primary) 0%, #b91c1c 100%);
     color: white;
     border: none;
     padding: 1rem 2.5rem;
@@ -337,13 +337,13 @@ body.season-mode .splash-container::after {
     border-radius: 2rem;
     cursor: pointer;
     font-weight: 600;
-    box-shadow: 0 4px 14px rgba(234, 88, 12, 0.4);
+    box-shadow: 0 4px 14px rgba(220, 38, 38, 0.4);
     transition: transform 0.2s, box-shadow 0.2s;
 }
 
 .btn-splash:hover {
     transform: translateY(-2px);
-    box-shadow: 0 6px 20px rgba(234, 88, 12, 0.6);
+    box-shadow: 0 6px 20px rgba(220, 38, 38, 0.6);
 }
 
 .fade-out { 
@@ -495,7 +495,7 @@ main {
 .close-modal:hover { color: var(--text); }
 
 .login-notice {
-    background-color: rgba(245, 158, 11, 0.1);
+    background-color: rgba(220, 38, 38, 0.1);
     border-left: 3px solid var(--accent);
     color: var(--text-muted);
     font-size: 0.85rem;
@@ -551,12 +551,12 @@ input[type="file"] {
 input[type="file"]:hover { border-color: var(--primary); color: var(--text); }
 
 .btn-admin-action {
-    background: linear-gradient(135deg, var(--primary) 0%, #b45309 100%);
+    background: linear-gradient(135deg, var(--primary) 0%, #b91c1c 100%);
     border: none; color: white; padding: 0.8rem 1.5rem; border-radius: 6px;
     cursor: pointer; font-weight: bold; font-size: 1rem; transition: transform 0.1s, box-shadow 0.2s;
     align-self: flex-start;
 }
-.btn-admin-action:hover { transform: translateY(-1px); box-shadow: 0 4px 12px rgba(234, 88, 12, 0.4); }
+.btn-admin-action:hover { transform: translateY(-1px); box-shadow: 0 4px 12px rgba(220, 38, 38, 0.4); }
 .btn-admin-action:disabled { background: #334155; color: var(--text-muted); cursor: not-allowed; transform: none; box-shadow: none; }
 
 .btn-logout {
